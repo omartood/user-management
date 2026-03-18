@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --accent: #4f46e5;
+  --accent-light: #818cf8;
+  --accent-dark: #3730a3;
+  --muted: #64748b;
+  --card: #f8fafc;
+  --gradient-start: #4f46e5;
+  --gradient-end: #7c3aed;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #f1f5f9;
+    --accent: #818cf8;
+    --accent-light: #a5b4fc;
+    --accent-dark: #6366f1;
+    --muted: #94a3b8;
+    --card: #1e293b;
+    --gradient-start: #4338ca;
+    --gradient-end: #6d28d9;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Subtle grid for landing */
+.landing-grid {
+  background-image:
+    linear-gradient(to right, rgba(99, 102, 241, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.dark .landing-grid {
+  background-image:
+    linear-gradient(to right, rgba(129, 140, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(129, 140, 248, 0.06) 1px, transparent 1px);
+}
